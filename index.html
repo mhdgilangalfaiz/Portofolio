@@ -786,6 +786,16 @@ footer {
   border-color: rgba(225,48,108,0.4);
   background: rgba(225,48,108,0.08);
 }
+.foot-social a[aria-label="GitHub"]:hover {
+  color: var(--purple-light);
+  border-color: var(--border-accent);
+  background: rgba(139,92,246,0.08);
+}
+.foot-social a[aria-label="WhatsApp"]:hover {
+  color: #25d366;
+  border-color: rgba(37,211,102,0.4);
+  background: rgba(37,211,102,0.08);
+}
 .nav-avatar {
   width: 36px;
   height: 36px;
@@ -1040,7 +1050,7 @@ footer {
   /* hamburger & menu lama disembunyikan, tombol tema tetap di atas */
   .hamburger, .mobile-menu { display: none !important; }
   body { padding-bottom: 110px; }
-  #back-top { bottom: 100px; right: 18px; }
+  #back-top { bottom: 124px; right: 18px; }
 
   [data-theme="dark"] .bottom-nav {
     --bn-bg: linear-gradient(180deg, rgba(255,255,255,.20) 0%, rgba(255,255,255,.05) 55%, rgba(255,255,255,.10) 100%);
@@ -1161,6 +1171,42 @@ footer {
   .bn-item.active { opacity: 0; }
 }
 
+/* ── FOOTER RESPONSIVE ── */
+.foot-icons { display: flex; align-items: center; gap: 8px; }
+
+@media (max-width: 768px) {
+  footer {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: 16px;
+    row-gap: 14px;
+    padding: 24px 5% 28px;
+  }
+  .foot-social { display: contents; }
+  .foot-icons { grid-column: 1; grid-row: 1; gap: 6px; }
+  .foot-social a { width: 30px; height: 30px; font-size: 14px; }
+  .foot-links {
+    grid-column: 2; grid-row: 1;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+  }
+  .foot-links a { font-size: 12px; }
+  .foot-copy {
+    grid-column: 1 / -1; grid-row: 2;
+    text-align: center;
+    font-size: 12px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+  }
+}
+
+/* Thumbnail flyer proyek (tampil utuh, tidak dipotong) */
+.cert-thumb.thumb-flyer {
+  object-position: center 28%;
+}
+
 </style>
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
@@ -1268,7 +1314,7 @@ footer {
   </span>
 </h1>
     <p class="hero-sub reveal">
-      Mahasiswa Sistem Informasi semester 6 yang antusias di bidang UI/UX Design &amp; pengembangan web, dengan pengalaman kerja nyata di dunia administrasi dan teknologi.
+      Mahasiswa Sistem Informasi semester 8 yang antusias di bidang UI/UX Design &amp; pengembangan web, dengan pengalaman kerja nyata di dunia administrasi dan teknologi.
     </p>
     <div class="hero-actions reveal">
       <a href="#projects" class="btn-primary">Lihat Proyek →</a>
@@ -1303,7 +1349,7 @@ footer {
     </div>
     <div class="about-grid">
       <div class="reveal">
-        <p>Hello everyone, perkenalkan saya Gilang, mahasiswa Sistem Informasi semester 6 yang memiliki ketertarikan kuat di bidang UI/UX Design dan pengembangan web. Saya percaya teknologi yang baik harus terasa mudah dan menyenangkan bagi penggunanya.</p>
+        <p>Hello everyone, perkenalkan saya Gilang, mahasiswa Sistem Informasi semester 8 yang memiliki ketertarikan kuat di bidang UI/UX Design dan pengembangan web. Saya percaya teknologi yang baik harus terasa mudah dan menyenangkan bagi penggunanya.</p>
         <p>Sejak September 2024, saya bekerja sebagai Staf Administrasi di salah satu kantor travel umrah yang berada di Medan. Di sana saya menangani pembuatan invoice klien, manifest jamaah, e-ticket maskapai, hingga rekapitulasi penjualan seat pesawat selama satu musim keberangkatan.</p>
         <p>Di bidang akademik, kelompok saya pernah meraih predikat terbaik 1 dalam proyek desain aplikasi menggunakan Figma di semester 4. Saya terus belajar dan mengembangkan skill di bidang teknologi setiap harinya.</p>
         <div class="skill-wrap">
@@ -1317,17 +1363,20 @@ footer {
   <span class="pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="16" height="16"> HTML</span>
   <span class="pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="16" height="16"> CSS</span>
   <span class="pill"><img src="images/js.png" width="28" height="21"> JavaScript</span>
+  <span class="pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="16" height="16"> React</span>
   <span class="pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="16" height="16"> PHP</span>
+  <span class="pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="16" height="16"> Laravel</span>
   <span class="pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="16" height="16"> MySQL</span>
   <span class="pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="16" height="16"> Dart</span>
   <span class="pill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="16" height="16"> Figma</span>
+  <span class="pill">
+  <img src="images/capcut.png" width="20" height="20"> CapCut
+</span>
   <span class="pill">
   <img src="images/excel.png" width="22" height="22"> Microsoft Excel
 </span>
   <span class="pill">
   <img src="images/word.png" width="20" height="20"> Microsoft Word
-</span><span class="pill">
-  <img src="images/capcut.png" width="20" height="20"> CapCut
 </span>
 </div>
         <div class="mini-label">Pengalaman</div>
@@ -1335,7 +1384,7 @@ footer {
           <div class="exp-dot"></div>
           <div>
             <div class="exp-role">Mahasiswa Sistem Informasi</div>
-            <div class="exp-co">Semester 6 · 2023 – sekarang</div>
+            <div class="exp-co">Semester 8 · 2023 – sekarang</div>
           </div>
         </div>
         <div class="exp-item">
@@ -1355,8 +1404,15 @@ footer {
         <div class="exp-item">
           <div class="exp-dot"></div>
           <div>
-            <div class="exp-role">Mobile Dev (Project Akademik)</div>
-            <div class="exp-co">Project Semester 6 · 2026</div>
+            <div class="exp-role">Mobile Develover (Project Akademik)</div>
+            <div class="exp-co">Project Semester 6 · 2025</div>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-dot"></div>
+          <div>
+            <div class="exp-role">Web Develover (Website Travel Umrah)</div>
+            <div class="exp-co">Project Akhir · 2026</div>
           </div>
         </div>
       </div>
@@ -1397,21 +1453,24 @@ footer {
           <span class="tag">Prototyping</span>
         </div>
         </div>
-      <div class="proj-card reveal" data-cat="web">
-  <span class="badge wip" style="position: absolute; top: 16px; right: 16px;">WIP</span>
-  <div class="card-head">
-    <img
-  src="images/proj-umrah.png"
-  alt="Preview Web Travel Umrah"
-  class="cert-thumb"
-  onclick="openCertLightbox('images/proj-umrah.png', 'Web Manajemen Travel Umrah', 'PHP & MySQL · 2025')">
+<div class="proj-card reveal" data-cat="mobile">
+  <div class="card-head" style="justify-content: flex-end;">
+  <img
+    src="images/proj-ps.png"
+    alt="Preview Gaming Zone"
+    class="cert-thumb"
+    onclick="openCertLightbox('images/proj-ps.png', 'Gaming Zone — Aplikasi Manajemen & Rental Konsol Game', 'Flutter · SQLite · Mobile App · 2026')">
+  <span class="badge live" style="position: absolute; top: 16px; right: 16px;">Selesai</span>
   </div>
-  <div class="card-title">Web Manajemen Travel Umrah</div>
-  <div class="card-desc">Web untuk portofolio dan penjualan paket umrah. Dibangun dengan PHP native dan MySQL menggunakan XAMPP sebagai local server.</div>
+  <div class="card-title">Gaming Zone — Manajemen Rental Game</div>
+  <div class="card-desc">
+    Aplikasi mobile untuk mengelola bisnis rental konsol game dengan dashboard interaktif,
+    transaksi rental, serta laporan pendapatan.
+  </div>
   <div class="card-tags">
-    <span class="tag">PHP</span>
-    <span class="tag">MySQL</span>
-    <span class="tag">XAMPP</span>
+    <span class="tag">Flutter</span>
+    <span class="tag">Dart</span>
+    <span class="tag">SQLite</span>
   </div>
 </div>
 <div class="proj-card reveal" data-cat="mobile">
@@ -1428,28 +1487,25 @@ footer {
     <span class="tag">Dart</span>
   </div>
 </div>
-<div class="proj-card wide reveal" data-cat="mobile">
-  <div class="card-head" style="justify-content: flex-end;">
-  <img
-    src="images/proj-ps.png"
-    alt="Preview Gaming Zone"
-    class="cert-thumb"
-    onclick="openCertLightbox('images/proj-ps.png', 'Gaming Zone — Aplikasi Manajemen & Rental Konsol Game', 'Flutter · SQLite · Mobile App · 2026')">
-  <span class="badge live" style="position: absolute; top: 16px; right: 16px;">Selesai</span>
+<div class="proj-card wide reveal" data-cat="web">
+  <span class="badge wip" style="position: absolute; top: 16px; right: 16px;">WIP</span>
+  <div class="card-head">
+    <img
+  src="images/proj-sah-umrah.jpg"
+  alt="Preview Desain Sistem Informasi SAH Umrah"
+  class="cert-thumb thumb-flyer"
+  onclick="openCertLightbox('images/proj-sah-umrah.jpg', 'SAH Umrah — Desain Sistem Informasi', 'Tampilan Desktop (Admin) & Mobile (Jamaah) · Project Akhir · 2026')">
   </div>
-  <div class="card-title">Gaming Zone — Manajemen & Rental Konsol Game</div>
-  <div class="card-desc">
-    Aplikasi mobile untuk mengelola bisnis rental konsol game dengan dashboard interaktif,
-    monitoring status konsol secara real-time, transaksi rental, laporan pendapatan,
-    serta manajemen member dalam satu platform modern.
-  </div>
+  <div class="card-title">SAH Umrah — Sistem Informasi Travel Umrah</div>
+  <div class="card-desc">Platform digital untuk pengelolaan perjalanan umrah yang amanah, profesional, dan terintegrasi. Fitur unggulan meliputi manajemen umrah, tiket pesawat, pengajuan visa, pembayaran terintegrasi, data jamaah, serta laporan.</div>
   <div class="card-tags">
-    <span class="tag">Flutter</span>
-    <span class="tag">Dart</span>
-    <span class="tag">SQLite</span>
+    <span class="tag">PHP</span>
+    <span class="tag">MySQL</span>
+    <span class="tag">React</span>
+    <span class="tag">Payment Gateway</span>
   </div>
 </div>
-      <div class="proj-card wide reveal" data-cat="mobile">
+<div class="proj-card wide reveal" data-cat="mobile">
         <div class="card-head" style="justify-content: flex-end;">
           <img
   src="images/proj-kopikita.png"
@@ -1633,16 +1689,21 @@ footer {
 
 <footer id="footer">
   <div class="foot-social">
-    <a href="https://instagram.com/mhdgilangalfz_" target="_blank" rel="noopener" aria-label="Instagram">
-      <i class="fab fa-instagram"></i>
-    </a>
-    <a href="https://github.com/mhdgilangalfaiz" target="_blank" rel="noopener" aria-label="GitHub">
-      <i class="fab fa-github"></i>
-    </a>
-    <span class="foot-copy">@gilangalfaiz_.</span>
-  </div>
+    <div class="foot-icons">
+      <a href="https://wa.me/6285270145369" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="https://instagram.com/mhdgilangalfz_" target="_blank" rel="noopener" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://github.com/mhdgilangalfaiz" target="_blank" rel="noopener" aria-label="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+   </div>
   <div class="foot-links">
     <a href="#home">Home</a>
+    <a href="#about">About</a>
     <a href="#projects">Projects</a>
     <a href="#certificate">Certificate</a>
   </div>
